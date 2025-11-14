@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .card-base { fill: #2d6cdf; }
+      .card-highlight { fill: #639bff; }
+      .card-shadow { fill: #1c47aa; }
+      .card-chip { fill: #e8f2ff; }
+      .chip-detail { fill: #bcceff; }
+      .data-line { fill: #acc8ff; }
+      .accent { fill: #78aeff; }
+    </style>
+  </defs>
+  
+  <!-- Base card body -->
+  <rect class="card-base" x="3" y="4" width="10" height="8" rx="1" ry="1"/>
+  
+  <!-- Top highlight band -->
+  <rect class="card-highlight" x="3" y="4" width="10" height="2" rx="1" ry="1"/>
+  
+  <!-- Bottom shadow band -->
+  <rect class="card-shadow" x="2" y="11" width="12" height="1"/>
+  <rect class="accent" x="3" y="10" width="10" height="1"/>
+  
+  <!-- Left indicator slot -->
+  <rect class="accent" x="3" y="6" width="1" height="4"/>
+  
+  <!-- Chip area -->
+  <rect class="card-chip" x="4" y="7" width="4" height="2"/>
+  <rect class="chip-detail" x="4" y="7" width="4" height="0.5"/>
+  <rect class="chip-detail" x="5" y="8" width="2" height="0.5"/>
+  
+  <!-- Data lines on right side -->
+  <rect class="data-line" x="9" y="7" width="4" height="0.5"/>
+  <rect class="data-line" x="9" y="9" width="3" height="0.5"/>
+  <rect class="data-line" x="9" y="10" width="3" height="0.5"/>
+  
+  <!-- Signal/transmission indicator (arrow) -->
+  <path class="accent" d="M12,6 L13,7 L13,8 L12,9 L12,8 L11,8 L12,7 Z" opacity="0.9"/>
+</svg>
